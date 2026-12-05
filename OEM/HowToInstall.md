@@ -1,6 +1,7 @@
 # 1. Prepare
 - Install DB OEM
 - Configure DB
+
 SQL>
 ```
 alter system set "_allow_insert_with_update_check"=true scope=both;
