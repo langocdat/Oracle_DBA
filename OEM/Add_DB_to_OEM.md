@@ -32,6 +32,8 @@ systemctl disable firewalld.service
 
 <img width="1894" height="229" alt="image" src="https://github.com/user-attachments/assets/d221fb34-9655-4e12-8969-d81cd5770729" />
 
+---------------
+
 ## Add database instance
 <img width="951" height="583" alt="image" src="https://github.com/user-attachments/assets/1bcd3a1b-630f-44bf-be8f-7be2e8935655" />
 
