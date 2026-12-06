@@ -2,7 +2,7 @@
 - Install AGENT
 - Add database to OEM
 
-# 1. Install AGENT
+# 1. Install AGENT to HOST
 - Add configure to /etc/hosts
 
 [root@srv03 ~]#
