@@ -32,6 +32,7 @@ systemctl disable firewalld.service
 
 <img width="1894" height="229" alt="image" src="https://github.com/user-attachments/assets/d221fb34-9655-4e12-8969-d81cd5770729" />
 
+## Add database instance
 <img width="951" height="583" alt="image" src="https://github.com/user-attachments/assets/1bcd3a1b-630f-44bf-be8f-7be2e8935655" />
 
 <img width="650" height="608" alt="image" src="https://github.com/user-attachments/assets/71291111-9e35-4fc4-a204-e9bebe56e004" />
@@ -39,6 +40,9 @@ systemctl disable firewalld.service
 <img width="1876" height="903" alt="image" src="https://github.com/user-attachments/assets/f8cb45c8-7ac6-479f-9125-40d1b6f21569" />
 
 <img width="1886" height="681" alt="image" src="https://github.com/user-attachments/assets/549f2ef4-26be-411a-9fa9-6ecb18b54d66" />
+
+## Add cluster 
+
 
 <img width="823" height="371" alt="image" src="https://github.com/user-attachments/assets/f05482df-37bf-4368-ab2e-4e100f267d95" />
 
