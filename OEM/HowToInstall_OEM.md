@@ -47,3 +47,15 @@ Extracting the installer . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 <img width="1000" height="750" alt="image" src="https://github.com/user-attachments/assets/3d819d4b-1240-47f0-bb5c-8d38ee112680" />
 
+# 3. Start OEM
+```
+export OMS_HOME=/u01/app/oracle/oem
+/u01/app/oracle/oem/bin/emctl stop oms -all
+/u01/app/oracle/oem/bin/emctl start oms
+/u01/app/oracle/oem/bin/emctl status oms
+/u01/app/oracle/oem/bin/emctl status oms -details
+```
+
+- Access the link ```https://<IP_ADDRESS>:7803/em```
+
+<img width="1008" height="646" alt="image" src="https://github.com/user-attachments/assets/54d46bb4-a4fa-4ced-9fbd-d8095fd113b8" />
