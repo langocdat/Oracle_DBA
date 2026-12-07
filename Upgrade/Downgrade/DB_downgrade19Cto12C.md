@@ -8,6 +8,7 @@
 SQL> ```select * from  V$TIMEZONE_FILE;```
 
 > If the result not exists in old Oracle home, please apply patch
+
 > PATH: $ORACLE_HOME/oracore/zoneinfo
 
 <img width="560" height="626" alt="image" src="https://github.com/user-attachments/assets/cac9dee3-66a2-4fa9-98c7-6cc1d8a4c512" />
