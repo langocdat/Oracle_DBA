@@ -14,6 +14,7 @@ SQL> ```select * from  V$TIMEZONE_FILE;```
 
 <img width="773" height="423" alt="image" src="https://github.com/user-attachments/assets/54727490-0e3b-4c29-8a9a-14efa9afabcf" />
 
+
 ```
 [oracle@srvdc software]$ cd 39938301/
 [oracle@srvdc 39938301]$ ls
