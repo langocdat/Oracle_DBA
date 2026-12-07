@@ -8,7 +8,9 @@
 SQL> ```select * from  V$TIMEZONE_FILE;```
 
 > If the result not exists in old Oracle home, please apply patch
+<img width="560" height="626" alt="image" src="https://github.com/user-attachments/assets/cac9dee3-66a2-4fa9-98c7-6cc1d8a4c512" />
 
+<img width="773" height="423" alt="image" src="https://github.com/user-attachments/assets/54727490-0e3b-4c29-8a9a-14efa9afabcf" />
 
 
 
