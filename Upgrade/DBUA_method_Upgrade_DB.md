@@ -51,8 +51,9 @@ dbua
 ```
 
 <img width="1002" height="790" alt="image" src="https://github.com/user-attachments/assets/5287bf40-45e3-4a89-8556-453e182677c1" />
-> If tool don't detected the database, please add information to the /etc/oratab file.
-> orcl:/u01/app/oracle/product/12c/dbhome_1:N#
+> *If tool don't detected the database, please add information to the /etc/oratab file.*
+
+> *orcl:/u01/app/oracle/product/12c/dbhome_1:N#*
 
 
 <img width="1002" height="790" alt="image" src="https://github.com/user-attachments/assets/ada30176-535f-433f-bd53-5a7089448fa5" />
