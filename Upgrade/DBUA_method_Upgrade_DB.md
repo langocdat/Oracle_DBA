@@ -1,7 +1,7 @@
 # Prerequire:
 - Install only database software 19C
 
-## Step 1: Run command
+## Step 1: Run command (in the 12c environment)
 [oracle]$ `java -jar /u01/app/oracle/product/19c/dbhome_1/rdbms/admin/preupgrade.jar TEXT TERMINAL`
 ```
 ==================
@@ -30,7 +30,7 @@ $ORACLE_HOME/perl/bin/perl -I$ORACLE_HOME/perl/lib -I$ORACLE_HOME/rdbms/admin $O
 Preupgrade complete: 2026-12-09T15:25:31
 ```
 
-## Step 2: Run the previous result 
+## Step 2: Run the preupgrade_fixups.sql (in the 12c environment)
 [oracle]$ `$ORACLE_HOME/perl/bin/perl -I$ORACLE_HOME/perl/lib -I$ORACLE_HOME/rdbms/admin $ORACLE_HOME/rdbms/admin/catcon.pl -l /u01/app/oracle/cfgtoollogs/orcldr/preupgrade/ -b preup_orcldr /u01/app/oracle/cfgtoollogs/orcldr/preupgrade/preupgrade_fixups.sql`
 ```
 [oracle@srv03 ~]$ $ORACLE_HOME/perl/bin/perl -I$ORACLE_HOME/perl/lib -I$ORACLE_HOME/rdbms/admin $ORACLE_HOME/rdbms/admin/catcon.pl -l /u01/app/oracle/cfgtoollogs/orcldr/preupgrade/ -b preup_orcldr /u01/app/oracle/cfgtoollogs/orcldr/preupgrade/preupgrade_fixups.sql
@@ -39,5 +39,20 @@ catcon: See [/u01/app/oracle/cfgtoollogs/orcldr/preupgrade//preup_orcldr*.log] f
 catcon: See [/u01/app/oracle/cfgtoollogs/orcldr/preupgrade//preup_orcldr_*.lst] files for spool files, if any
 catcon.pl: completed successfully
 ```
+
+## Step 3: Backup full database and create restore point
+## Step 4: Run DBUA tool (in the 19C environment)
+[oracle@srv03 ~]$ 
+```
+export ORACLE_HOME=/u01/app/oracle/product/19c/dbhome_1
+export PATH=$ORACLE_HOME/bin:$PATH
+export ORACLE_SID=orcl
+dbua
+```
+
+<img width="1002" height="790" alt="image" src="https://github.com/user-attachments/assets/5287bf40-45e3-4a89-8556-453e182677c1" />
+> If tool don't detected the database, please add information to the /etc/oratab file.
+> orcl:/u01/app/oracle/product/12c/dbhome_1:N#
+
 
 <img width="1002" height="790" alt="image" src="https://github.com/user-attachments/assets/ada30176-535f-433f-bd53-5a7089448fa5" />
