@@ -30,6 +30,7 @@ $ORACLE_HOME/perl/bin/perl -I$ORACLE_HOME/perl/lib -I$ORACLE_HOME/rdbms/admin $O
 Preupgrade complete: 2026-12-09T15:25:31
 ```
 
+## Step 2: Run the previous result 
 [oracle]$ `$ORACLE_HOME/perl/bin/perl -I$ORACLE_HOME/perl/lib -I$ORACLE_HOME/rdbms/admin $ORACLE_HOME/rdbms/admin/catcon.pl -l /u01/app/oracle/cfgtoollogs/orcldr/preupgrade/ -b preup_orcldr /u01/app/oracle/cfgtoollogs/orcldr/preupgrade/preupgrade_fixups.sql`
 ```
 [oracle@srv03 ~]$ $ORACLE_HOME/perl/bin/perl -I$ORACLE_HOME/perl/lib -I$ORACLE_HOME/rdbms/admin $ORACLE_HOME/rdbms/admin/catcon.pl -l /u01/app/oracle/cfgtoollogs/orcldr/preupgrade/ -b preup_orcldr /u01/app/oracle/cfgtoollogs/orcldr/preupgrade/preupgrade_fixups.sql
