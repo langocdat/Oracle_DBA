@@ -51,9 +51,22 @@ dbua
 ```
 
 <img width="1002" height="790" alt="image" src="https://github.com/user-attachments/assets/5287bf40-45e3-4a89-8556-453e182677c1" />
+
 > *If tool don't detected the database, please add information to the /etc/oratab file.*
 
 > *orcl:/u01/app/oracle/product/12c/dbhome_1:N#*
 
+<img width="1002" height="227" alt="image" src="https://github.com/user-attachments/assets/006b275e-4ec8-499f-9d4f-5cd223c3160b" />
 
-<img width="1002" height="790" alt="image" src="https://github.com/user-attachments/assets/ada30176-535f-433f-bd53-5a7089448fa5" />
+<img width="1002" height="256" alt="image" src="https://github.com/user-attachments/assets/59fd30a8-7327-40c1-931f-00cbfe3a47c8" />
+
+<img width="1000" height="347" alt="image" src="https://github.com/user-attachments/assets/8d58c9c9-04b3-4e2c-b4f0-8287fb43bd58" />
+
+<img width="1002" height="521" alt="image" src="https://github.com/user-attachments/assets/ba737783-c3dc-45aa-a7aa-2483da0c1582" />
+
+<img width="1002" height="308" alt="image" src="https://github.com/user-attachments/assets/380cd43e-1903-4a36-83f9-d85847f9faca" />
+
+<img width="1002" height="790" alt="image" src="https://github.com/user-attachments/assets/e893a8ae-5a52-411f-97b7-66266ce5955f" />
+
+<img width="1002" height="790" alt="image" src="https://github.com/user-attachments/assets/78ae67fc-c38e-4a4b-9c2f-016272894fdb" />
+
