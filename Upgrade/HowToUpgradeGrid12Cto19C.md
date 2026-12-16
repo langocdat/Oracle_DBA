@@ -130,7 +130,10 @@ Oracle Clusterware version on node [srv2] is [19.0.0.0.0]
 38632161;Database Release Update : 19.30.0.0.260120(REL-JAN260130) (38632161)
 36758186;DBWLM RELEASE UPDATE 19.0.0.0.0 (36758186)
 ```
-
+```
+[grid@srv1 OPatch]$ crsctl query crs releasepatch
+[grid@srv1 OPatch]$ crsctl query crs softwarepatch
+```
 
 
 
