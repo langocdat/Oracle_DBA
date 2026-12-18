@@ -1,0 +1,17 @@
+Sub ChinhSpacingAfterBangVe0()
+    Dim tbl As Table
+    
+    ' Tắt cập nhật màn hình để macro chạy nhanh hơn với file nhiều bảng
+    Application.ScreenUpdating = False
+    
+    ' Duyệt qua từng bảng có trong tài liệu
+    For Each tbl In ActiveDocument.Tables
+        With tbl.Range.ParagraphFormat
+            .SpaceAfter = 0
+            .SpaceAfterAuto = False
+        End With
+    Next tbl
+    
+    Application.ScreenUpdating = True
+    MsgBox "Đã chỉnh xong Spacing After về 0pt cho " & ActiveDocument.Tables.Count & " bảng!", vbInformation, "Hoàn tất"
+End Sub
