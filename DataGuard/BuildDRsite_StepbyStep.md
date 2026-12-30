@@ -60,6 +60,9 @@ Database altered.
 
 # II. The DR site
 
+- *AUDIT_FILE_DEST	$ORACLE_BASE/admin/<DB_UNIQUE_NAME>/adump*
+
+
 ## 1. Copy Password file from DC site to DR site
 ```
 ASMCMD [+DATA/ORCLDR] > mkdir PARAMETERFILE
