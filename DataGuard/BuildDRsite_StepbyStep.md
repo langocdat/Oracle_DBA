@@ -8,6 +8,7 @@ ASMCMD [+DATA/ORCL/DGBROKER] > pwd
 ```
 ```
 Structure: dr2<DB_UNIQUE_NAME>.dat
+
 SQL> alter system set dg_broker_config_file1='+DATA/ORCL/DGBROKER/dr1orcl.dat' scope=both sid='*';
 System SET altered.
 
